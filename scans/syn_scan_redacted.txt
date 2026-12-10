@@ -1,0 +1,19 @@
+# Nmap 7.993 scan initiated Thu Dec 10 17:05:43 2026 as: nmap -sS -oN scans/nmap_output.txt 192.168.X.X/XX
+Nmap scan report for 192.168.X.X
+Host is up (0.0052s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT    STATE    SERVICE
+22/tcp  filtered ssh
+23/tcp  filtered telnet
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: XX:XX:XX:XX:XX:XX (Zyxel Communications)
+
+Nmap scan report for archlinux (192.168.X.XX)
+Host is up (0.000083s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+
+# Nmap done at Thu Dec 10 17:05:52 2026 -- 256 IP addresses (2 hosts up) scanned in 8.93 seconds
